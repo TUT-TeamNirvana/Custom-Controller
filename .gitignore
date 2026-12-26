@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+.cache/
+mx.scratch
+*.tmp
+*.log
+!.settings
